@@ -10,7 +10,7 @@ public class Main{
        for(int i = 0; i < array.length; i++){
            sum+=array[i];
        }
-        System.out.println("Sum is "+sum);
+        System.out.println("Sum is this much "+sum);
 
         return sum;
 
